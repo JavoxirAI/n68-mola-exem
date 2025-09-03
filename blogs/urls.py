@@ -6,5 +6,5 @@ app_name = 'blogs'
 
 urlpatterns = [
     path('list/', blog_list_view, name='list'),
-    path('detail/', blog_detail_view, name='detail')
+    path('<int:pk>/', blog_detail_view, name='detail')
 ]

@@ -1,8 +1,8 @@
 from django.urls import path
 
-from auth.views import login_view, dashboard_view
+from auths.views import login_view, dashboard_view
 
-app_name = 'auth'
+app_name = 'auths'
 
 urlpatterns = [
     path('login/', login_view, name='login'),

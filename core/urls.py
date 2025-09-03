@@ -22,10 +22,10 @@ from django.urls import path, include
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('blogs/', include('blogs.urls', namespace='blogs')),
-    path('', include('pages.urls', namespace='pages')),
     path('pages/', include('pages.urls', namespace='pages')),
+    path('', include('pages.urls', namespace='pages')),
     path('shops/', include('shops.urls', namespace='shops')),
-    path('auth/', include('auth.urls', namespace='auth'))
+    path('auths/', include('auths.urls', namespace='auths'))
 ]
 
 
