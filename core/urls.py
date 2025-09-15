@@ -23,9 +23,9 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('blogs/', include('blogs.urls', namespace='blogs')),
     path('pages/', include('pages.urls', namespace='pages')),
-    path('', include('pages.urls', namespace='pages')),
+    path('', include('pages.urls', namespace='home')),
     path('shops/', include('shops.urls', namespace='shops')),
-    path('auths/', include('auths.urls', namespace='auths'))
+    path('accounts/', include('accounts.urls', namespace='accounts'))
 ]
 
 
